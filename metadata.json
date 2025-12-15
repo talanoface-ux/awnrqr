@@ -1,0 +1,5 @@
+{
+  "name": "Gemini TTS Studio",
+  "description": "A professional Text-to-Speech application replicating the Google AI Studio experience using Gemini 2.5 Flash.",
+  "requestFramePermissions": []
+}
